@@ -1,2 +1,2 @@
-[English Home](en-US_Home.md)|[简体中文主页](zh-Hans_Home.md)
+[English Home](en-US_Home.md)|[绠�浣撲腑鏂囦富椤礭(zh-Hans_Home.md)
 -|-

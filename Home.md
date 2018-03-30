@@ -1,3 +1,3 @@
 Welcome to the AeCC-Force-English wiki!
 
-[English](en-US_Home.md) | [¼òÌåÖĞÎÄ](zh-Hans_Home.md)
+[English](en-US_Home.md) | [ç®€ä½“ä¸­æ–‡](zh-Hans_Home.md)
