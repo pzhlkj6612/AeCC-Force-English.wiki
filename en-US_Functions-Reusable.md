@@ -9,7 +9,7 @@ int MultiByteToCStringUTF8(LPCCH lpMultiByteStr, CString &result)
 	LPTSTR lpWideCharStr = new wchar_t[cchWideChar];
 	int returns = MultiByteToWideChar(CP_UTF8, 0, lpMultiByteStr, -1, lpWideCharStr, cchWideChar);
 	result = CString(lpWideCharStr);
-	free(lpWideCharStr);
+	delete lpWideCharStr;
 	return returns;
 }
 ```
